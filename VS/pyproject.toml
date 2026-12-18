@@ -1,0 +1,21 @@
+[project]
+name = "osmnx-tutorial"
+version = "1.0.0"
+description = "Downloading and visualizing OpenStreetMap data using Python"
+requires-python = ">=3.12"
+
+dependencies = [
+    "osmnx>=2.0",
+    "geopandas",
+    "pandas",
+    "matplotlib",
+    "notebook",
+    "ipykernel"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []
